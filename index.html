@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="NJHihOPoxhMgjlM20nKs-5L0byli69e051ekLOflWjM" />
+  <title>Free 2026 Chrome Web Store Privacy Policy (privacy.html) &amp; Data Disclosure Generator</title>
+  <meta name="description" content="Generate a clean, GitHub Pages-ready privacy.html file AND exact copy-paste Chrome Web Store Privacy Practices tab answers aligned with your Manifest V3 permissions and optional Gumroad license verification. 100% local." />
+  <link rel="canonical" href="https://wei1212wei.github.io/chrome-extension-privacy-generator/" />
+  <meta property="og:title" content="2026 Chrome Web Store Privacy Policy &amp; Data Disclosure Generator (Free, Local)" />
+  <meta property="og:description" content="Download a clean privacy.html ready for GitHub Pages and copy-paste CWS Privacy Practices justifications in 30 seconds." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wei1212wei.github.io/chrome-extension-privacy-generator/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Chrome Web Store Privacy Policy & Data Disclosure Generator",
+    "url": "https://wei1212wei.github.io/chrome-extension-privacy-generator/",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <style>
+    :root { --bg:#0b1120; --card:#111c30; --ink:#f8fafc; --muted:#94a3b8; --border:#233554; --teal:#2dd4bf; --amber:#fbbf24; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .topbar { background:#060a14; border-bottom:1px solid var(--border); padding:9px 16px; font-size:13px; }
+    .topbar-inner { max-width:1160px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 16px; align-items:center; }
+    .topbar a { color:#cbd5e1; text-decoration:none; font-weight:600; margin-right:12px; }
+    .topbar a:hover, .topbar a.active { color:var(--teal); }
+    .wrap { max-width:1160px; margin:0 auto; padding:22px 16px 56px; }
+    .hero { background:linear-gradient(135deg,#0f172a 0%,#0f766e 100%); border:1px solid #233554; border-radius:16px; padding:24px; margin-bottom:20px; }
+    .hero h1 { margin:0 0 8px; font-size:clamp(22px,3vw,30px); }
+    .hero p { margin:0 0 12px; color:#ccfbf1; font-size:15px; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; }
+    .badge { font-size:12px; font-weight:700; padding:4px 10px; border-radius:999px; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.22); }
+    .grid { display:grid; grid-template-columns:420px 1fr; gap:18px; align-items:start; }
+    @media (max-width:900px) { .grid { grid-template-columns:1fr; } }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:16px; }
+    .card h2 { margin:0 0 10px; font-size:16.5px; }
+    label.f { display:block; font-size:12.5px; font-weight:700; color:#cbd5e1; margin-top:10px; }
+    input[type="text"], input[type="email"], input[type="date"], textarea { width:100%; margin-top:4px; background:#090f1c; color:#e2e8f0; border:1px solid #334155; border-radius:8px; padding:9px 10px; font-family:inherit; font-size:13.5px; }
+    .chk-list { display:flex; flex-direction:column; gap:8px; margin-top:12px; }
+    label.chk { display:flex; align-items:flex-start; gap:8px; font-size:13px; cursor:pointer; }
+    label.chk input { margin-top:4px; accent-color:#0f766e; }
+    .tabs { display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap; }
+    .tab { padding:8px 14px; border-radius:9px; border:1px solid #334155; background:#090f1c; color:#cbd5e1; font-weight:700; font-size:13.5px; cursor:pointer; font-family:inherit; }
+    .tab.active { background:#0f766e; border-color:#0f766e; color:#fff; }
+    pre.code { background:#090f1c; border:1px solid #334155; border-radius:10px; padding:14px; white-space:pre-wrap; word-break:break-word; font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12.5px; line-height:1.55; color:#e2e8f0; margin:0 0 12px; max-height:420px; overflow:auto; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .btn { display:inline-flex; align-items:center; gap:6px; padding:9px 14px; border-radius:9px; border:1px solid transparent; font-size:13.5px; font-weight:700; cursor:pointer; text-decoration:none; font-family:inherit; }
+    .btn-primary { background:#0f766e; color:#fff; }
+    .btn-amber { background:var(--amber); color:#0f172a; }
+    .btn-outline { background:transparent; color:#e2e8f0; border-color:#334155; }
+    .cta { background:linear-gradient(135deg,#1e293b 0%,#134e4a 100%); border:2px solid var(--amber); border-radius:14px; padding:18px 20px; }
+    .cta h3 { margin:0 0 6px; color:#fde68a; font-size:17px; }
+    .cta p { margin:0 0 12px; font-size:13.5px; color:#e2e8f0; }
+    .toast { font-size:12.5px; font-weight:700; color:var(--teal); }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <strong>LocalFirst Indie Dev Tools</strong>
+      <nav>
+        <a href="https://wei1212wei.github.io/">🏠 Tools Hub</a>
+        <a href="https://wei1212wei.github.io/chrome-extension-privacy-generator/" class="active">📜 CWS Privacy Generator</a>
+        <a href="https://wei1212wei.github.io/chrome-mv3-manifest-checker/">🔍 MV3 Manifest Checker</a>
+        <a href="https://wei1212wei.github.io/agents-md-generator/">🤖 AGENTS.md Generator</a>
+        <a href="https://wei1212wei.github.io/ai-bug-prompt-builder/">🐞 Bug Prompt Builder</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <header class="hero">
+      <h1>2026 Chrome Web Store Privacy Policy &amp; Data Disclosure Generator</h1>
+      <p>Generate a clean, GitHub Pages-ready <code>privacy.html</code> AND matching copy-paste answers for Chrome Web Store's Privacy Practices tab (Limited Use + Zero Remote Code + optional Gumroad license API) in 30 seconds.</p>
+      <div class="badges">
+        <span class="badge">📜 1-Click Download privacy.html</span>
+        <span class="badge">✅ Matches CWS Limited Use Policy</span>
+        <span class="badge">🔒 100% Local · Zero Login</span>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <h2>1. Extension &amp; Permission Details</h2>
+        <label class="f" for="extName">Extension Name
+          <input type="text" id="extName" value="My Local-First Extension" />
+        </label>
+        <label class="f" for="devName">Developer / Studio Name
+          <input type="text" id="devName" value="LocalFirst Indie Studio" />
+        </label>
+        <label class="f" for="contactEmail">Support / Privacy Contact Email
+          <input type="email" id="contactEmail" value="support@example.com" />
+        </label>
+        <label class="f" for="effectiveDate">Effective Date
+          <input type="date" id="effectiveDate" value="2026-12-19" />
+        </label>
+        <label class="f" for="singlePurpose">Single Purpose Statement (matches CWS Privacy Tab)
+          <textarea id="singlePurpose" rows="2">Provide a focused local-first browser productivity utility that processes everything client-side without collecting browsing history.</textarea>
+        </label>
+
+        <div class="chk-list" id="permChecks"></div>
+        <div class="chk-list" style="border-top:1px solid #233554;padding-top:10px;">
+          <label class="chk"><input type="checkbox" id="analyticsChk" /><span>Extension sends anonymized analytics telemetry (leave unchecked for 100% local-first)</span></label>
+        </div>
+      </section>
+
+      <section>
+        <div class="card">
+          <h2>2. Generated Outputs</h2>
+          <div class="tabs">
+            <button type="button" class="tab active" data-tab="privacyHtml">privacy.html (Host on GitHub Pages)</button>
+            <button type="button" class="tab" data-tab="cwsTabCopy">CWS Privacy Practices Tab Copy</button>
+          </div>
+          <pre class="code" id="codeOut"></pre>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" id="copyBtn">📋 Copy Active Tab</button>
+            <button type="button" class="btn btn-outline" id="downloadBtn">⬇️ Download privacy.html</button>
+            <a class="btn btn-outline" href="https://wei1212wei.github.io/chrome-mv3-manifest-checker/">🔍 Next: Audit manifest.json</a>
+            <span class="toast" id="toast"></span>
+          </div>
+        </div>
+
+        <div class="cta">
+          <h3>🚀 Ship Your Manifest V3 Extension Faster (Zero Rejection Loops)</h3>
+          <p>
+            Grab the <strong>Zero-Backend Indie Shipping Kit</strong> — minimal-permission MV3 starter, zero-backend Gumroad license verifier (<code>node --test</code> verified), CWS preflight CLI + 2026 Playbook, local-first web starter, and <code>AGENTS.md</code> / <code>CLAUDE.md</code> configs (MIT license).
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-amber" href="https://weiwave3.gumroad.com/l/zero-backend-kit/LAUNCH25" target="_blank" rel="noopener">Get Shipping Kit — $6.75 (25% Off Auto-Applied) →</a>
+            <a class="btn btn-outline" href="https://weiwave3.gumroad.com/l/dpxrvc" target="_blank" rel="noopener">🎁 Free $0+ Starter Pack</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module">
+    import { PERM_OPTIONS, generatePrivacyAssets } from './privacy-gen.js';
+
+    const $ = (id) => document.getElementById(id);
+    let activeTab = 'privacyHtml';
+    let lastOut = null;
+
+    const permBox = $('permChecks');
+    const defaults = new Set(['activeTab', 'storage', 'gumroadLicense']);
+    PERM_OPTIONS.forEach((p) => {
+      const lbl = document.createElement('label');
+      lbl.className = 'chk';
+      const inp = document.createElement('input');
+      inp.type = 'checkbox';
+      inp.value = p.id;
+      inp.checked = defaults.has(p.id);
+      inp.addEventListener('change', render);
+      const sp = document.createElement('span');
+      sp.textContent = p.label;
+      lbl.appendChild(inp);
+      lbl.appendChild(sp);
+      permBox.appendChild(lbl);
+    });
+
+    function render() {
+      const selectedPerms = Array.from(permBox.querySelectorAll('input:checked')).map((i) => i.value);
+      lastOut = generatePrivacyAssets({
+        extName: $('extName').value,
+        devName: $('devName').value,
+        contactEmail: $('contactEmail').value,
+        effectiveDate: $('effectiveDate').value,
+        singlePurpose: $('singlePurpose').value,
+        selectedPerms,
+        collectsAnalytics: $('analyticsChk').checked
+      });
+      $('codeOut').textContent = lastOut[activeTab];
+    }
+
+    document.querySelectorAll('.tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeTab = btn.dataset.tab;
+        document.querySelectorAll('.tab').forEach((b) => b.classList.toggle('active', b === btn));
+        render();
+      });
+    });
+
+    $('copyBtn').addEventListener('click', async () => {
+      const txt = $('codeOut').textContent;
+      try { await navigator.clipboard.writeText(txt); } catch {
+        const ta = document.createElement('textarea'); ta.value = txt; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      }
+      $('toast').textContent = '✅ Copied to clipboard!';
+      setTimeout(() => { $('toast').textContent = ''; }, 3000);
+    });
+
+    $('downloadBtn').addEventListener('click', () => {
+      const blob = new Blob([lastOut.privacyHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'privacy.html';
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+      $('toast').textContent = '⬇️ Downloaded privacy.html — ready for GitHub Pages!';
+      setTimeout(() => { $('toast').textContent = ''; }, 3000);
+    });
+
+    ['extName', 'devName', 'contactEmail', 'effectiveDate', 'singlePurpose', 'analyticsChk'].forEach((id) => {
+      $(id).addEventListener('input', render);
+      $(id).addEventListener('change', render);
+    });
+
+    render();
+  </script>
+</body>
+</html>
